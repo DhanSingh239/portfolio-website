@@ -1,0 +1,9 @@
+.env
+portfolio.db
+node_modules/
+npm-debug.log*
+.DS_Store
+.netlify/
+.dist/
+dist/
+build/

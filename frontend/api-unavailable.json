@@ -1,0 +1,3 @@
+{
+  "error": "API backend is not deployed on Netlify. Deploy the Express backend separately or convert it to Netlify Functions."
+}

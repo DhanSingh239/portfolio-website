@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dhan Singh Honhaga - Full Stack Developer Portfolio</title>
+  <meta name="description" content="Dhan Singh Honhaga is a full stack software developer building scalable web applications and interactive browser-based projects.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Dhan Singh Honhaga">
+  <link rel="canonical" href="/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dhan Singh Honhaga - Full Stack Developer Portfolio">
+  <meta property="og:description" content="Explore projects, skills, education, and contact details for full stack developer Dhan Singh Honhaga.">
+  <meta property="og:url" content="/">
+  <meta property="og:site_name" content="Dhan Singh Honhaga Portfolio">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Dhan Singh Honhaga - Full Stack Developer Portfolio">
+  <meta name="twitter:description" content="Explore projects, skills, education, and contact details for full stack developer Dhan Singh Honhaga.">
+  <link rel="stylesheet" href="css/styles.css">
+  <noscript>
+    <style>
+      .page-section {
+        display: block;
+      }
+    </style>
+  </noscript>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar" aria-label="Primary navigation">
+    <div class="container">
+      <a href="/" class="nav-brand" data-page="home">Portfolio</a>
+      <ul class="nav-menu">
+        <li><a href="/" class="nav-link active" data-page="home">Home</a></li>
+        <li><a href="/about" class="nav-link" data-page="about">About</a></li>
+        <li><a href="/projects" class="nav-link" data-page="projects">Projects</a></li>
+        <li><a href="/skills" class="nav-link" data-page="skills">Skills</a></li>
+        <li><a href="/experience" class="nav-link" data-page="experience">Education</a></li>
+        <li><a href="/contact" class="nav-link" data-page="contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <main>
+  <section id="home" class="hero page-section active" data-page="home">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text">
+          <p class="hero-greeting">Hello,</p>
+          <h1 id="heroName">I am Dhan Singh Honhaga</h1>
+          <p id="heroTitle" class="hero-subtitle">Full Stack Software Developer</p>
+          <div class="hero-buttons">
+            <a href="/about" class="btn btn-secondary" data-page="about">About Me</a>
+            <a href="/skills" class="btn btn-secondary" data-page="skills">Skills</a>
+            <a href="/projects" class="btn btn-secondary" data-page="projects">Project</a>
+            <a href="/contact" class="btn btn-secondary" data-page="contact">Contact</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about page-section" data-page="about">
+    <div class="container">
+      <h1 class="section-title">About Me</h1>
+      <div class="about-content">
+        <div class="about-text">
+          <p id="aboutBio">Motivated Full-Stack Developer pursuing B.Tech in Computer Science, with hands-on experience in building scalable web applications and interactive browser-based games. Proficient in React, Node.js, JavaScript, and MongoDB, with strong knowledge of Data Structures and Algorithms. Developed projects like an Online Voting System and Flappy Bird Clone, focusing on clean code, responsive design, and real-world problem solving.</p>
+          <div class="contact-info">
+            <p><strong>Email :</strong> <a id="aboutEmail" href="mailto:vdhan9798@gmail.com" aria-label="Email Dhan Singh Honhaga">Email</a></p>
+            <p><strong>Phone :</strong> <a id="aboutPhone" href="tel:+919798431118" aria-label="Phone Dhan Singh Honhaga">Phone</a></p>
+            <p><strong>Location :</strong> <span id="aboutLocation">Ranchi, Jharkhand, India</span></p>
+            <p><strong>LinkedIn :</strong> <a href="https://www.linkedin.com/in/dhan-singh-b240b5323" target="_blank" rel="noopener noreferrer">dhan-singh-b240b5323</a></p>
+            <p><strong>GitHub :</strong> <a href="https://www.github.com/DhanSingh239" target="_blank" rel="noopener noreferrer">DhanSingh239</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects page-section" data-page="projects">
+    <div class="container">
+      <h1 class="section-title">Projects</h1>
+      <div class="projects-grid" id="projectsGrid">
+        <!-- Projects will be loaded here -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills page-section" data-page="skills">
+    <div class="container">
+      <h1 class="section-title">My Skills</h1>
+      <div class="skills-container" id="skillsContainer">
+        <!-- Skills will be loaded here -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="experience page-section" data-page="experience">
+    <div class="container">
+      <h1 class="section-title">Education & Certifications</h1>
+      <div class="timeline" id="experienceTimeline">
+        <!-- Experience will be loaded here -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact page-section" data-page="contact">
+    <div class="container">
+      <h1 class="section-title">Contact Me</h1>
+      <div class="contact-content">
+        <form id="contactForm" class="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="contact">
+          <p class="hidden-field">
+            <label>Do not fill this out if you are human: <input name="bot-field"></label>
+          </p>
+          <div class="form-group">
+            <label for="contactName">Full Name *</label>
+            <input type="text" id="contactName" name="name" placeholder="Full Name" required>
+          </div>
+          <div class="form-group">
+            <label for="contactEmail">Email Address *</label>
+            <input type="email" id="contactEmail" name="email" placeholder="Email Address" required>
+          </div>
+          <div class="form-group">
+            <label for="contactPhone">Mobile Number</label>
+            <input type="tel" id="contactPhone" name="phone" placeholder="Mobile number">
+          </div>
+          <div class="form-group">
+            <label for="contactSubject">Subject</label>
+            <input type="text" id="contactSubject" name="subject" placeholder="Subject">
+          </div>
+          <div class="form-group">
+            <label for="contactMessageInput">Your Message *</label>
+            <textarea id="contactMessageInput" name="message" rows="5" placeholder="Your Message" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+        <div id="contactStatus" class="contact-status" role="status" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="not-found" class="not-found page-section" data-page="notFound">
+    <div class="container">
+      <h1 class="section-title">Page Not Found</h1>
+      <div class="not-found-content">
+        <p>The page you are looking for does not exist.</p>
+        <a href="/" class="btn btn-primary" data-page="home">Back Home</a>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Dhan Singh Honhaga. All rights reserved.</p>
+      <div class="social-links">
+        <a href="https://www.github.com/DhanSingh239" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/dhan-singh-b240b5323" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a id="footerEmail" href="mailto:vdhan9798@gmail.com" aria-label="Email Dhan Singh Honhaga">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
